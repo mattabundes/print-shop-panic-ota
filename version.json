@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.2.2/PrintShopPanic-latest.apk",
-    "versionCode":  44,
-    "versionName":  "6.2.2",
-    "notes":  "v6.2.2: Permanent GitHub OTA + VG3 dancer bar + 16-bit US-380 road + cop passing + weather \u0026 vibration."
+    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.2.3/PrintShopPanic-latest.apk",
+    "versionCode":  45,
+    "versionName":  "6.2.3",
+    "notes":  "v6.2.3: 2D Cel-Shaded HUD capsules, circular outlined controls \u0026 VG3 dancer-bar layering."
 }
