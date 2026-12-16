@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.3.3/PrintShopPanic-latest.apk",
-    "versionCode":  49,
-    "versionName":  "6.3.3",
-    "notes":  "v6.3.3: Cleaner Breaker, HVAC \u0026 Drink Cooler placement."
+    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.3.4/PrintShopPanic-latest.apk",
+    "versionCode":  50,
+    "versionName":  "6.3.4",
+    "notes":  "v6.3.4: Likeness-locked 2D Cel-Shaded Matt sprite sheet."
 }
