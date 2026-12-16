@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.2.3/PrintShopPanic-latest.apk",
-    "versionCode":  45,
-    "versionName":  "6.2.3",
-    "notes":  "v6.2.3: 2D Cel-Shaded HUD capsules, circular outlined controls \u0026 VG3 dancer-bar layering."
+    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.3/PrintShopPanic-latest.apk",
+    "versionCode":  46,
+    "versionName":  "6.3",
+    "notes":  "v6.3: 2D Cel-Shaded Print Shop Floor (warehouse backdrop, Roland VG3s, HUD \u0026 controls)."
 }
