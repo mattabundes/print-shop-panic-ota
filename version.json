@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.3/PrintShopPanic-latest.apk",
-    "versionCode":  46,
-    "versionName":  "6.3",
-    "notes":  "v6.3: 2D Cel-Shaded Print Shop Floor (warehouse backdrop, Roland VG3s, HUD \u0026 controls)."
+    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.3.1/PrintShopPanic-latest.apk",
+    "versionCode":  47,
+    "versionName":  "6.3.1",
+    "notes":  "v6.3.1: Instant GitHub API OTA + 2D Cel-Shaded Print Shop Floor."
 }
