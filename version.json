@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.5/PrintShopPanic-latest.apk",
-    "versionCode":  52,
-    "versionName":  "6.5",
-    "notes":  "v6.5: US-380 bridge fix, lowered HVAC/Breaker, Ink/Media spacing, Cel-Shaded Ink Cabinet \u0026 Title Screen."
+    "versionCode":  53,
+    "versionName":  "6.6",
+    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.6/PrintShopPanic-v6.6.apk",
+    "notes":  "Restored MSC wall sign, American flag, and event-reactive Shop TVs; mini-game 3s countdown, cel buttons, and Marcus character support; tighter UPS Run timer and connected US-377/380 bridge."
 }
