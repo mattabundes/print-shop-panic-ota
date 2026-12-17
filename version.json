@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.4/PrintShopPanic-latest.apk",
-    "versionCode":  51,
-    "versionName":  "6.4",
-    "notes":  "v6.4: 2D Cel-Shaded Marcus, Matt, SEAL 62, Graphtec, RIP Desk, Dock \u0026 VG3 take-up roll!"
+    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.5/PrintShopPanic-latest.apk",
+    "versionCode":  52,
+    "versionName":  "6.5",
+    "notes":  "v6.5: US-380 bridge fix, lowered HVAC/Breaker, Ink/Media spacing, Cel-Shaded Ink Cabinet \u0026 Title Screen."
 }
