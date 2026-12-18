@@ -1,6 +1,6 @@
 {
-    "versionCode":  54,
-    "versionName":  "6.7",
-    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.7/PrintShopPanic-v6.7.apk",
-    "notes":  "Added Cut-Vinyl Decals (read job, grab color vinyl, load plotter, send job, weed, apply transfer tape, box) and 3 new mini-games: Transfer Tape Swipe, Vinyl Weeding Pick, and UPS Box Packer."
+    "versionCode":  55,
+    "versionName":  "6.8",
+    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.8/PrintShopPanic-v6.8.apk",
+    "notes":  "Fixed Leonard sprite, RIP PC Plotter dispatch for Cut-Vinyl Decals, in-shop Weed/Squeegee mini-game trigger, smooth walk cycle, Summer Heat truck cooling, wall-mounted MSC sign, and reordered shop layout."
 }
