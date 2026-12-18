@@ -1,6 +1,6 @@
 {
-    "versionCode":  57,
-    "versionName":  "6.10",
-    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.10/PrintShopPanic-v6.10.apk",
-    "notes":  "Scaled Matt \u0026 Marcus to match Leonard and shop machines, cel-shaded UPS Store \u0026 associate, and adult Chocolate \u0026 Black Labrador Retrievers."
+    "versionCode":  58,
+    "versionName":  "6.11",
+    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.11/PrintShopPanic-v6.11.apk",
+    "notes":  "Smooth 6-frame consistent 3/4 walk/run sprite sheets for Matt and Marcus across Shop, UPS Store, and Mini-Games."
 }
