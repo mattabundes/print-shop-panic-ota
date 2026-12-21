@@ -1,6 +1,6 @@
 {
-    "versionCode":  59,
-    "versionName":  "6.12",
-    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.12/PrintShopPanic-v6.12.apk",
-    "notes":  "Head-aligned \u0026 uniform-scaled walk/run frames for Matt \u0026 Marcus, tuned stride cadence, and added smooth stride bounce."
+    "versionCode":  60,
+    "versionName":  "6.13",
+    "apkUrl":  "https://github.com/mattabundes/print-shop-panic-ota/releases/download/v6.13/PrintShopPanic-v6.13.apk",
+    "notes":  "Print Shop Panic v6.13 (versionCode 60)"
 }
