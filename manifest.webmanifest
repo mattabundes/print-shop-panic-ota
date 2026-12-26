@@ -1,0 +1,25 @@
+{
+  "name": "Print Shop Panic!",
+  "short_name": "Print Shop Panic",
+  "description": "16-bit Print Shop Arcade + US-380 UPS Run for iPhone, iPad & Desktop",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#090E15",
+  "theme_color": "#090E15",
+  "icons": [
+    {
+      "src": "./assets/img/apple-touch-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/img/apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
